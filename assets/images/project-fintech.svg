@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg-fin" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#191338"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="wallet-card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="55%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="24" fill="url(#bg-fin)"/>
+  <circle cx="400" cy="250" r="190" fill="#7C3AED" fill-opacity="0.18"/>
+  <rect x="48" y="64" width="212" height="372" rx="20" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <circle cx="96" cy="142" r="22" fill="#7C3AED" fill-opacity="0.35" stroke="#7C3AED"/>
+  <rect x="70" y="186" width="168" height="66" rx="12" stroke="#FFFFFF" stroke-opacity="0.22" stroke-dasharray="5 4"/>
+  <rect x="70" y="284" width="168" height="66" rx="12" fill="#4F46E5" fill-opacity="0.16" stroke="#4F46E5" stroke-opacity="0.5"/>
+  <rect x="292" y="34" width="224" height="432" rx="34" fill="#0F172A" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="2"/>
+  <rect x="314" y="78" width="180" height="114" rx="18" fill="url(#wallet-card)"/>
+  <rect x="314" y="266" width="180" height="48" rx="12" fill="#FFFFFF" fill-opacity="0.06"/>
+  <rect x="314" y="326" width="180" height="48" rx="12" fill="#FFFFFF" fill-opacity="0.06"/>
+  <rect x="548" y="84" width="204" height="332" rx="20" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <circle cx="650" cy="206" r="56" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="12"/>
+  <circle cx="650" cy="206" r="56" stroke="#06B6D4" stroke-width="12" stroke-dasharray="310 352" stroke-linecap="round" transform="rotate(-90 650 206)"/>
+</svg>

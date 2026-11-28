@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg-ecom" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#17153B"/>
+      <stop offset="100%" stop-color="#0E172A"/>
+    </linearGradient>
+    <linearGradient id="card-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="24" fill="url(#bg-ecom)"/>
+  <circle cx="150" cy="110" r="150" fill="#7C3AED" fill-opacity="0.22"/>
+  <circle cx="670" cy="390" r="160" fill="#06B6D4" fill-opacity="0.2"/>
+  <rect x="46" y="42" width="470" height="416" rx="22" fill="#0F172A" fill-opacity="0.9" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <rect x="70" y="102" width="66" height="26" rx="13" fill="url(#card-accent)"/>
+  <rect x="146" y="102" width="76" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="232" y="102" width="76" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="70" y="148" width="200" height="136" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <rect x="84" y="162" width="172" height="68" rx="10" fill="#4F46E5" fill-opacity="0.28"/>
+  <rect x="288" y="148" width="204" height="136" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <rect x="302" y="162" width="176" height="68" rx="10" fill="#7C3AED" fill-opacity="0.28"/>
+  <rect x="70" y="302" width="200" height="136" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <rect x="288" y="302" width="204" height="136" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <rect x="536" y="72" width="218" height="356" rx="20" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16"/>
+  <circle cx="576" cy="144" r="16" fill="#4F46E5"/>
+  <circle cx="618" cy="144" r="16" fill="#7C3AED"/>
+  <circle cx="660" cy="144" r="16" fill="#06B6D4"/>
+  <circle cx="702" cy="144" r="16" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="558" y="184" width="174" height="44" rx="12" fill="url(#card-accent)"/>
+  <rect x="558" y="242" width="174" height="44" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.2"/>
+</svg>
